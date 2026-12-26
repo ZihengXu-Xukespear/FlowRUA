@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.pdf binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.pptx binary
+*.gif binary
+*.obj binary
+*.stl binary
+assets/agilex_piper/** -text
+*.STL binary
+*.zip binary

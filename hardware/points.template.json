@@ -1,0 +1,119 @@
+{
+  "serial": null,
+  "units": "m",
+  "camera_frame": "realsense_optical",
+  "base_frame": "piper_base",
+  "mount": "fixed_eye_to_hand",
+  "fit": [
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "check": [
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "camera_xyz": [
+        null,
+        null,
+        null
+      ],
+      "base_xyz": [
+        null,
+        null,
+        null
+      ]
+    }
+  ]
+}

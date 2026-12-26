@@ -1,0 +1,68 @@
+{
+  "key": "02",
+  "interrupt": 526,
+  "interrupt_phase": "transfer",
+  "dt": 0.02,
+  "asr": [
+    {
+      "type": "onset",
+      "id": 1,
+      "tick": 28
+    },
+    {
+      "type": "partial",
+      "id": 1,
+      "tick": 88
+    },
+    {
+      "type": "partial",
+      "id": 1,
+      "tick": 124
+    },
+    {
+      "type": "final",
+      "id": 1,
+      "tick": 171
+    },
+    {
+      "type": "onset",
+      "id": 2,
+      "tick": 526
+    },
+    {
+      "type": "partial",
+      "id": 2,
+      "tick": 582
+    },
+    {
+      "type": "partial",
+      "id": 2,
+      "tick": 619
+    },
+    {
+      "type": "partial",
+      "id": 2,
+      "tick": 661
+    },
+    {
+      "type": "partial",
+      "id": 2,
+      "tick": 701
+    },
+    {
+      "type": "final",
+      "id": 2,
+      "tick": 752
+    }
+  ],
+  "turns": [
+    {
+      "raw": "YELLOW",
+      "received": 214
+    },
+    {
+      "raw": "INSPECT YELLOW",
+      "received": 793
+    }
+  ]
+}

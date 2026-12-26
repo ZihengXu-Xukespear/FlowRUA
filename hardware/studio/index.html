@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三机位录制 · PiPER RUA</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/studio.css">
+<script defer src="/studio.js"></script>
+</head>
+<body>
+<svg id="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="cloud" viewBox="0 0 24 24"><path d="M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13.5 1.5A4.3 4.3 0 0 1 19 18h-1M12 21V11m-4 4 4-4 4 4"/></symbol>
+<symbol id="maximize" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 7V5q0-2 2-2h5l3 3h8q2 0 2 2v10q0 2-2 2H4q-2 0-2-2ZM2 10h20"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="disk" viewBox="0 0 24 24"><path d="M2 14 5 5h14l3 9v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Zm0 0h20m-16 3h.5m3 0h.5"/></symbol>
+<symbol id="done" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 1"/></symbol>
+</svg>
+<header><div class="wrap top">
+  <div class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28h16M9 28l3-9L6 9l4-5 13 4 3 5-5 3-2-4-8-1 6 8-2 9M26 13l3 2-1 5m-7-4 1 5 3 1"/><circle cx="9" cy="8" r="1.2"/><circle cx="14" cy="19" r="1.1"/></svg>PiPER <span>RUA</span><b>三机位录制</b></div>
+  <div class="system"><span><svg><use href="#disk"/></svg><span id="space">正在读取磁盘</span></span><span><svg><use href="#cloud"/></svg>Optional SSH upload</span></div>
+</div></header>
+<main class="wrap">
+ <section class="control">
+  <div><div class="heading"><h1>实时画面</h1><span id="online" role="status">正在连接</span></div>
+  <div class="spec">RealSense D435 <i></i> 640 × 480 <i></i> 30 fps <i></i> 录制全局和桌面侧视</div></div>
+  <div class="buttons">
+    <div class="timer"><span id="phase">待机</span><time id="timer">00:00:00</time></div>
+    <button id="start" disabled><span class="circle"></span>开始录制</button>
+    <button id="stop" disabled><span class="square"></span>结束录制</button>
+  </div>
+ </section>
+ <div id="notice" role="alert" hidden></div>
+ <section class="grid" aria-label="三路实时预览"></section>
+ <template id="camera">
+  <article>
+    <div class="view"><img alt=""><div class="waiting">等待连接</div><span class="rec">REC</span>
+    <button class="expand" title="放大画面"><svg><use href="#maximize"/></svg></button></div>
+    <div class="meta"><span class="number"></span><div><h2></h2><span class="serial"></span></div><div class="rate"></div></div>
+  </article>
+ </template>
+ <section class="library">
+   <div class="heading"><h2>录制记录</h2><span id="count"></span><span class="hint">结束后自动上传，保留本地副本</span></div>
+   <div class="tablebox"><table>
+    <thead><tr><th>开始时间</th><th>时长</th><th>文件大小</th><th>回放</th><th>上传状态</th><th>本地文件</th></tr></thead>
+    <tbody id="history"></tbody>
+   </table><div id="empty">还没有录制记录</div></div>
+   <div class="paths"><span><svg><use href="#folder"/></svg><span id="root"></span></span><button id="remote" title="复制服务器目录"><svg><use href="#cloud"/></svg>~/FlowRUA/recordings/<svg><use href="#copy"/></svg></button></div>
+ </section>
+</main>
+<dialog id="viewer"><div class="dialogbar"><strong id="caption"></strong><button id="exit" aria-label="关闭"><svg><use href="#close"/></svg></button></div><img id="large" alt="放大画面" hidden><video id="player" playsinline controls hidden></video></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

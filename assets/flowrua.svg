@@ -1,0 +1,120 @@
+<svg role="img" aria-labelledby="title desc" width="1600" height="362" viewBox="0 0 1600 362" xmlns="http://www.w3.org/2000/svg">
+<title id="title">FlowRUA</title>
+<desc id="desc">Full-duplex robot control with streaming speech. An audio waveform flows toward a robot arm reaching for a blue cube.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#dcf4fa"/><stop offset=".38" stop-color="#f7fbff"/><stop offset=".58" stop-color="#fbfdff"/><stop offset="1" stop-color="#e2e7ff"/></linearGradient>
+ <linearGradient id="letter"><stop stop-color="#2351d9"/><stop offset="1" stop-color="#286bed"/></linearGradient>
+ <linearGradient id="wave"><stop stop-color="#0faeaa"/><stop offset=".6" stop-color="#318de8"/><stop offset="1" stop-color="#304fe0"/></linearGradient>
+ <linearGradient id="arm" x1=".1" y1=".1" x2=".86" y2=".6"><stop stop-color="#4467a4"/><stop offset=".45" stop-color="#233c73"/><stop offset="1" stop-color="#101e40"/></linearGradient>
+ <linearGradient id="metal" x2=".65" y2="1"><stop stop-color="#f9feff"/><stop offset="1" stop-color="#94b9f1"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.45" fill="#7295c7" opacity=".33"/></pattern>
+ <clipPath id="frame"><rect width="1600" height="362" rx="29"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1600" height="362" fill="url(#bg)"/>
+<path d="M0 0H352L220 362H0ZM1330 0H1600V362H1210Z" fill="url(#grid)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.5">
+<path opacity="0.250" d="M-52 102 C65 119 65 312 163 250 S273 55 356 157.0 Q391 183 446 182"/>
+<path opacity="0.264" d="M-52 109 C65 125 65 305 163 246 S273 59 356 158.6 Q391 183 446 182"/>
+<path opacity="0.278" d="M-52 116 C65 131 65 298 163 242 S273 63 356 160.2 Q391 183 446 182"/>
+<path opacity="0.292" d="M-52 123 C65 137 65 291 163 238 S273 67 356 161.8 Q391 183 446 182"/>
+<path opacity="0.306" d="M-52 130 C65 143 65 284 163 234 S273 71 356 163.4 Q391 183 446 182"/>
+<path opacity="0.320" d="M-52 137 C65 149 65 277 163 230 S273 75 356 165.0 Q391 183 446 182"/>
+<path opacity="0.334" d="M-52 144 C65 155 65 270 163 226 S273 79 356 166.6 Q391 183 446 182"/>
+<path opacity="0.348" d="M-52 151 C65 161 65 263 163 222 S273 83 356 168.2 Q391 183 446 182"/>
+<path opacity="0.362" d="M-52 158 C65 167 65 256 163 218 S273 87 356 169.8 Q391 183 446 182"/>
+<path opacity="0.376" d="M-52 165 C65 173 65 249 163 214 S273 91 356 171.4 Q391 183 446 182"/>
+<path opacity="0.390" d="M-52 172 C65 179 65 242 163 210 S273 95 356 173.0 Q391 183 446 182"/>
+<path opacity="0.404" d="M-52 179 C65 185 65 235 163 206 S273 99 356 174.6 Q391 183 446 182"/>
+<path opacity="0.418" d="M-52 186 C65 191 65 228 163 202 S273 103 356 176.2 Q391 183 446 182"/>
+<path opacity="0.432" d="M-52 193 C65 197 65 221 163 198 S273 107 356 177.8 Q391 183 446 182"/>
+<path opacity="0.446" d="M-52 200 C65 203 65 214 163 194 S273 111 356 179.4 Q391 183 446 182"/>
+<path opacity="0.460" d="M-52 207 C65 209 65 207 163 190 S273 115 356 181.0 Q391 183 446 182"/>
+<path opacity="0.474" d="M-52 214 C65 215 65 200 163 186 S273 119 356 182.6 Q391 183 446 182"/>
+<path opacity="0.488" d="M-52 221 C65 221 65 193 163 182 S273 123 356 184.2 Q391 183 446 182"/>
+<path opacity="0.502" d="M-52 228 C65 227 65 186 163 178 S273 127 356 185.8 Q391 183 446 182"/>
+<path opacity="0.516" d="M-52 235 C65 233 65 179 163 174 S273 131 356 187.4 Q391 183 446 182"/>
+<path opacity="0.530" d="M-52 242 C65 239 65 172 163 170 S273 135 356 189.0 Q391 183 446 182"/>
+<path opacity="0.544" d="M-52 249 C65 245 65 165 163 166 S273 139 356 190.6 Q391 183 446 182"/>
+</g><g fill="none" stroke-linecap="round" stroke-width="6">
+<path stroke="rgb(9,169,177)" d="M39 175.6v10.9"/>
+<path stroke="rgb(9,167,178)" d="M47 174.5v13.0"/>
+<path stroke="rgb(10,165,180)" d="M55 172.5v17.0"/>
+<path stroke="rgb(11,163,181)" d="M63 170.6v20.8"/>
+<path stroke="rgb(12,161,183)" d="M71 166.7v28.5"/>
+<path stroke="rgb(13,160,184)" d="M79 154.1v53.8"/>
+<path stroke="rgb(14,158,186)" d="M87 136.6v88.7"/>
+<path stroke="rgb(15,156,187)" d="M95 131.5v99.0"/>
+<path stroke="rgb(16,154,189)" d="M103 132.4v97.3"/>
+<path stroke="rgb(17,152,190)" d="M111 113.0v135.9"/>
+<path stroke="rgb(18,151,192)" d="M119 90.0v182.0"/>
+<path stroke="rgb(19,149,193)" d="M127 101.1v159.8"/>
+<path stroke="rgb(20,147,195)" d="M135 129.0v103.9"/>
+<path stroke="rgb(21,145,196)" d="M143 137.5v87.0"/>
+<path stroke="rgb(22,143,198)" d="M151 136.2v89.5"/>
+<path stroke="rgb(23,142,199)" d="M159 145.0v72.0"/>
+<path stroke="rgb(24,140,201)" d="M167 157.3v47.4"/>
+<path stroke="rgb(25,138,202)" d="M175 160.8v40.3"/>
+<path stroke="rgb(26,136,204)" d="M183 152.7v56.7"/>
+<path stroke="rgb(27,134,205)" d="M191 140.9v80.2"/>
+<path stroke="rgb(28,133,207)" d="M199 139.8v82.5"/>
+<path stroke="rgb(29,131,208)" d="M207 144.5v72.9"/>
+<path stroke="rgb(30,129,210)" d="M215 135.5v91.0"/>
+<path stroke="rgb(31,127,211)" d="M223 119.6v122.8"/>
+<path stroke="rgb(32,125,213)" d="M231 122.9v116.2"/>
+<path stroke="rgb(33,124,214)" d="M239 140.3v81.5"/>
+<path stroke="rgb(33,122,216)" d="M247 145.6v70.8"/>
+<path stroke="rgb(34,120,217)" d="M255 138.0v86.0"/>
+<path stroke="rgb(35,118,219)" d="M263 136.2v89.6"/>
+<path stroke="rgb(36,116,220)" d="M271 145.6v70.7"/>
+<path stroke="rgb(37,115,222)" d="M279 152.4v57.2"/>
+<path stroke="rgb(38,113,223)" d="M287 147.4v67.1"/>
+<path stroke="rgb(39,111,225)" d="M295 144.7v72.6"/>
+<path stroke="rgb(40,109,226)" d="M303 154.7v52.6"/>
+<path stroke="rgb(41,107,228)" d="M311 165.5v30.9"/>
+<path stroke="rgb(42,106,229)" d="M319 169.3v23.4"/>
+<path stroke="rgb(43,104,231)" d="M327 171.3v19.4"/>
+<path stroke="rgb(44,102,232)" d="M335 173.9v14.3"/>
+<path stroke="rgb(45,100,234)" d="M343 175.4v11.2"/>
+<path stroke="rgb(46,98,235)" d="M351 175.8v10.4"/>
+<path stroke="rgb(47,97,237)" d="M359 175.9v10.1"/>
+<path stroke="rgb(48,95,238)" d="M367 176.0v10.0"/>
+<path stroke="rgb(49,93,240)" d="M375 176.0v10.0"/>
+<path stroke="rgb(50,91,241)" d="M383 176.0v10.0"/>
+</g>
+<circle cx="448" cy="182" r="6.5" fill="#225ad4"/><circle cx="448" cy="182" r="14" stroke="#225ad4" stroke-width="1.6" fill="none" opacity=".35"/>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<text x="800" y="193" font-weight="700" font-size="145" letter-spacing="-7" fill="#101f40">Flow<tspan fill="url(#letter)">RUA</tspan></text>
+<text x="800" y="264" font-weight="500" font-size="35" letter-spacing="-.6" fill="#223856">Full-duplex robot control with streaming speech</text>
+</g>
+<g stroke="#7398d7" fill="none">
+<circle cx="1425" cy="176" r="147" stroke-dasharray="3 7" stroke-width="2" opacity=".55"/>
+<circle cx="1425" cy="176" r="123" opacity=".28"/>
+<path d="M1195 300h379" stroke-width="2" opacity=".44"/>
+</g>
+<g stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="1447" cy="303" rx="133" ry="8" fill="#aec3ee" opacity=".65"/>
+<path d="M1222 239c14-47 62-63 78-63" fill="none" stroke="#3870d8" stroke-width="3" stroke-dasharray="5 8"/>
+<path d="m1212 225 10 16 15-11" stroke="#3870d8" stroke-width="4" fill="none"/>
+<path d="M1427 293v-13q0-11 15-12h79q16 0 16 12v13" fill="url(#arm)" stroke="#102345" stroke-width="4"/>
+<rect x="1414" y="288" width="136" height="13" rx="6" fill="#102345"/>
+<path d="M1452 267v-44h55v44" fill="url(#metal)" stroke="#152b56" stroke-width="5"/>
+<path d="m1480 224 44-121-32-15-46 111" stroke="#132a52" stroke-width="12" fill="url(#metal)"/>
+<path d="m1480 222 38-122" stroke="url(#arm)" stroke-width="43"/>
+<path d="m1491 208 27-86" stroke="#698dd4" stroke-width="5"/>
+<path d="m1515 97-161-21-7 32 155 17" stroke="#142b57" stroke-width="7" fill="url(#metal)"/>
+<path d="M1511 98 1364 77" stroke="url(#arm)" stroke-width="38"/>
+<path d="m1489 102-93-13" stroke="#648cdb" stroke-width="4"/>
+<path d="M1359 80 1313 141" stroke="#192f60" stroke-width="35"/>
+<path d="M1355 80 1310 141" stroke="url(#metal)" stroke-width="18"/>
+<g transform="translate(1479 224)"><circle r="36" fill="url(#arm)" stroke="#122548" stroke-width="4"/><circle r="23.76" fill="none" stroke="#7eacf9" stroke-width="3"/><circle r="9.72" fill="#dbe9ff"/></g>
+<g transform="translate(1514 100)"><circle r="31" fill="url(#arm)" stroke="#122548" stroke-width="4"/><circle r="20.46" fill="none" stroke="#7eacf9" stroke-width="3"/><circle r="8.370000000000001" fill="#dbe9ff"/></g>
+<g transform="translate(1359 80)"><circle r="26" fill="url(#arm)" stroke="#122548" stroke-width="4"/><circle r="17.16" fill="none" stroke="#7eacf9" stroke-width="3"/><circle r="7.0200000000000005" fill="#dbe9ff"/></g>
+<g transform="translate(1312 143)"><circle r="21" fill="url(#arm)" stroke="#122548" stroke-width="4"/><circle r="13.860000000000001" fill="none" stroke="#7eacf9" stroke-width="3"/><circle r="5.67" fill="#dbe9ff"/></g>
+<path d="M1306 164v21" stroke="#273f74" stroke-width="21"/>
+<rect x="1266" y="177" width="80" height="24" rx="7" fill="url(#arm)"/>
+<path d="m1273 194-8 24v24l8 4m66-52 8 24v24l-8 4" fill="none" stroke="#13294f" stroke-width="10"/>
+<path d="m1280 218 27-10 26 10-26 10Z" fill="#7fceff"/><path d="M1280 218v39l27 10v-39" fill="#377df2"/><path d="M1307 228v39l26-10v-39" fill="#1853ce"/>
+<path d="M1262 280l44 14 46-14-46-14Z" fill="none" stroke="#3298cf" stroke-width="2" stroke-dasharray="4 6"/>
+<circle cx="1325" cy="187" r="4" fill="#57e6cb"/>
+</g></g></svg>

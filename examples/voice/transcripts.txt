@@ -1,0 +1,10 @@
+01a: Move the red block to the blue pad.
+01b: Wait, put it on the yellow pad instead.
+02a: Carry the red block to the yellow pad.
+02b: Hold it over the green pad for inspection, then finish the delivery.
+03a: Put the red block on the blue pad.
+03b: Change of plan. Stack it on the white block.
+04a: Move the red block to the green pad.
+04b: Now swap the red and white blocks. Use green as a buffer.
+05a: Take the red block to the blue pad.
+05b: Use the yellow pad instead. Then, press the green button.
